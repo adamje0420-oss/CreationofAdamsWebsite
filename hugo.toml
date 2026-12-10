@@ -2,3 +2,8 @@ baseURL = 'https://github.com/adamje0420-oss/CreationofAdamsWebsite.git/'
 locale = 'en-us'
 title = 'Adam Jeong | IT Specialist'
 theme = 'ananke'
+
+[[menus.main]]
+name = 'About Me'
+pageRef = '/posts/hello'
+weight = 10
