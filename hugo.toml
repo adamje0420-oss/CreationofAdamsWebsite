@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://github.com/adamje0420-oss/CreationofAdamsWebsite.git/'
 locale = 'en-us'
-title = 'Adam Jeong | IT Web App Dev'
+title = 'Adam Jeong | IT Specialist'
 theme = 'ananke'
